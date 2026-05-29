@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Trismart</string>
+    <string name="app_tagline">Connecting Batangas, One Message at a Time</string>
+    <string name="login_title">Welcome to Trismart</string>
+    <string name="enter_phone">Enter your mobile number</string>
+    <string name="send_otp">Send OTP</string>
+    <string name="verify_number">Verify your number</string>
+    <string name="tab_chats">Chats</string>
+    <string name="tab_friends">Friends</string>
+    <string name="tab_community">Community</string>
+    <string name="tab_notifications">Alerts</string>
+    <string name="tab_profile">Profile</string>
+</resources>

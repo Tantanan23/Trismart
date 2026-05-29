@@ -1,0 +1,2 @@
+-keep,allowobfuscation,allowshrinking class com.trismart.app.authentication.AuthViewModel
+-keep,allowobfuscation,allowshrinking class com.trismart.app.authentication.AuthViewModel

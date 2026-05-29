@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#2196F3</color>
+    <string name="app_name">Trismart</string>
+    <string name="app_tagline">Connecting Batangas, One Message at a Time</string>
+    <string name="enter_phone">Enter your mobile number</string>
+    <string name="gcm_defaultSenderId" translatable="false">YOUR_PROJECT_NUMBER</string>
+    <string name="google_api_key" translatable="false">YOUR_API_KEY_HERE</string>
+    <string name="google_app_id" translatable="false">YOUR_MOBILE_SDK_APP_ID</string>
+    <string name="google_crash_reporting_api_key" translatable="false">YOUR_API_KEY_HERE</string>
+    <string name="google_storage_bucket" translatable="false">trismart-app.appspot.com</string>
+    <string name="login_title">Welcome to Trismart</string>
+    <string name="project_id" translatable="false">trismart-app</string>
+    <string name="send_otp">Send OTP</string>
+    <string name="tab_chats">Chats</string>
+    <string name="tab_community">Community</string>
+    <string name="tab_friends">Friends</string>
+    <string name="tab_notifications">Alerts</string>
+    <string name="tab_profile">Profile</string>
+    <string name="verify_number">Verify your number</string>
+    <style name="Theme.Trismart" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
